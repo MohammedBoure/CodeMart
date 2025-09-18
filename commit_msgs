@@ -5,3 +5,6 @@ init project
 -----
 
 correct name files
+-----
+
+fix(manifest): correct program name in manifest file

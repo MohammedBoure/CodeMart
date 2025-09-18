@@ -1,6 +1,6 @@
 {
-  "name": "BTP-MiniV1-Beta",
-  "short_name": "BTP-MiniV1-Beta",
+  "name": "CodeMart",
+  "short_name": "CodeMart",
   "description": "برنامج تسيير مبيعات و ديون",
   "start_url": "/index.html",
   "scope": "/index.html",
