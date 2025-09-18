@@ -1,0 +1,41 @@
+{
+  "name": "BTP-MiniV1-Beta",
+  "short_name": "BTP-MiniV1-Beta",
+  "description": "برنامج تسيير مبيعات و ديون",
+  "start_url": "/sales.html",
+  "scope": "/user_index.html",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "window-controls-overlay"],
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#403e3f",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "lang": "ar",
+  "dir": "rtl",
+  "prefer_related_applications": false
+}
